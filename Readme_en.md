@@ -1920,8 +1920,7 @@
 
 ## <a id="df9d9982d70a9b99fdfc0c27bac60e12"></a>Harden&&Crack
 
-
-
+- [**1**Star][6d] [Kotlin] [heyaibi/airgate](https://github.com/heyaibi/airgate) Offline Device-Owner watchdog for hardening dedicated Android devices for cold-storage — 14 wireless/USB/system-tamper signals, reactive DevicePolicyManager hardening via Dhizuku and auto factory-reset wipe; 100% offline (no INTERNET permission), GPL-3.0
 
 # <a id="c8cd36b0b75c53d7b4caa914f6dd2600"></a>Other
 
