@@ -1920,8 +1920,7 @@
 
 ## <a id="df9d9982d70a9b99fdfc0c27bac60e12"></a>Harden&&Crack
 
-
-
+- [**1**Star][6d] [Kotlin] [heyaibi/s4](https://github.com/heyaibi/s4) Offline Android app for BIP-39 → SLIP-39 paper backup — splits any BIP-39 seed phrase or raw entropy into 2-16 SLIP-39 shares and restores from any T with fingerprint and Recovery Guide; 100% offline (no INTERNET permission), GPL-3.0
 
 # <a id="c8cd36b0b75c53d7b4caa914f6dd2600"></a>Other
 
